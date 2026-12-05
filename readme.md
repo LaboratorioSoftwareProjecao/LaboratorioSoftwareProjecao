@@ -8,8 +8,8 @@ Frontend e Backend seguem seus roadmaps em paralelo para implementar o fluxo def
 
 ### Progresso do Frontend (Foco MVP)
 
-- [ ] **Definir a identidade visual.** **← etapa atual**
-- [ ] Apresentar a identidade visual.
+- [x] **Definir a identidade visual.** **← etapa atual**
+- [x] Apresentar a identidade visual.
 - [ ] Criar o protótipo no Figma (fluxos do MVP).
 - [ ] Apresentar o protótipo do MVP.
 - [ ] Ajustar o protótipo a partir do feedback.
@@ -28,8 +28,8 @@ Frontend e Backend seguem seus roadmaps em paralelo para implementar o fluxo def
 
 ### Progresso do Backend (Foco MVP)
 
-- [ ] **Definir contratos RESTful do MVP (OpenAPI/Swagger).** **← etapa atual**
-- [ ] Apresentar os contratos RESTful.
+- [x] **Definir contratos RESTful do MVP (OpenAPI/Swagger).** **← etapa atual**
+- [x] Apresentar os contratos RESTful.
 - [ ] Definir a arquitetura do Backend.
 - [ ] Apresentar a arquitetura.
 - [ ] Criar a estrutura inicial em Spring Boot.
